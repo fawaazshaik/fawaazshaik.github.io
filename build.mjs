@@ -73,14 +73,10 @@ const home = `
 <section class="hero wrap" aria-labelledby="home-title" data-workbench>
 <div class="workbench-grid" aria-hidden="true"></div>
 <div class="hero-copy"><p class="eyebrow">Mechatronic Systems Engineering</p>
-<h1 id="home-title"><span>Ahmed</span> <span>Fawaaz</span> <span>Shaik<span class="hero-period">.</span></span></h1>
+<h1 id="home-title"><span>Fawaaz</span> <span>Shaik</span></h1>
 <p class="hero-intro">I build systems that move, sense, and respond. My work spans robotics, mechanical design, and embedded electronics.</p>
 <div class="actions"><a class="button primary" href="#work">Explore projects</a><a class="button" href="${resume}" download>Download resume</a></div>
 <div class="hero-meta"><span>Simon Fraser University</span><span>Surrey, BC, Canada</span></div></div>
-<figure class="workbench-photo">
-<div class="workbench-frame"><img src="assets/projects/object-detection-arm/masterpi.webp" alt="My MasterPi robot with its camera, gripper, and orange arm" width="698" height="584" fetchpriority="high"><span class="workbench-target" aria-hidden="true"></span></div>
-<figcaption><span>MasterPi robotic arm</span><a href="projects/object-detection-arm/">Inspect the project</a></figcaption>
-</figure>
 </section>
 <section id="work" class="wrap section"><div class="section-heading" data-reveal><div><p class="eyebrow">Selected work</p><h2>Engineering projects</h2></div><p>Six projects across robotics, embedded systems, mechanical design, and software.</p></div><div class="project-grid">${cards}</div></section>
 <section id="skills" class="wrap section" data-reveal><div class="section-heading"><div><p class="eyebrow">Technical skills</p><h2>My toolkit</h2></div><p>Tested in coursework, builds, and the robotics classroom. Linked tools take you to a project that uses them.</p></div>
