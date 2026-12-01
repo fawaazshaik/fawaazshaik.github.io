@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Vision-Based Shape Detection &amp; Robotic Arm | Ahmed Fawaaz Shaik</title>
+<meta name="description" content="OpenCV geometry feeds a camera-guided pick-and-place sequence.">
+<meta name="theme-color" content="#08121f">
+<link rel="canonical" href="https://fawaazshaik.github.io/projects/shape-detection-arm/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmed Fawaaz Shaik">
+<meta property="og:title" content="Computer Vision-Based Shape Detection &amp; Robotic Arm | Ahmed Fawaaz Shaik">
+<meta property="og:description" content="OpenCV geometry feeds a camera-guided pick-and-place sequence.">
+<meta property="og:url" content="https://fawaazshaik.github.io/projects/shape-detection-arm/">
+<meta property="og:image" content="https://fawaazshaik.github.io/assets/projects/shape-detection-arm/workflow.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="../../" aria-label="Ahmed Fawaaz Shaik, home"><span class="mark" aria-hidden="true">AF<span>S</span></span><span>Fawaaz Shaik</span></a>
+<nav aria-label="Main navigation"><ul><li><a href="../../#work">Projects</a></li><li><a href="../../#about">About</a></li><li><a href="../../#skills">Skills</a></li><li><a href="../../#experience">Experience</a></li><li><a href="../../#education">Education</a></li><li><a href="../../#resume">Résumé</a></li></ul></nav>
+<a class="button small" href="../../#contact">Contact</a>
+</div></header>
+
+<main id="main" tabindex="-1">
+<div class="wrap project-intro">
+<a class="back-link" href="../../#work">All projects</a>
+<p class="eyebrow">Robotics <span class="divider">/</span> May – August 2026</p>
+<h1>Computer Vision-Based Shape Detection &amp; Robotic Arm</h1><p class="lede">OpenCV geometry feeds a camera-guided pick-and-place sequence.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>OpenCV</li><li>MasterPi</li><li>Servo control</li></ul>
+</div>
+<div class="wrap project-layout">
+<div class="case-copy">
+<section id="objective"><h2>Engineering objective</h2><p>Recognize a selected geometric shape in a camera frame and use its position to guide a robotic pick-and-place operation.</p></section><section id="challenges"><h2>Technical challenges</h2><p>Contours depend on the camera view and segmentation. A stable detection still needs to be translated into a reachable arm position with enough clearance for the gripper.</p></section><section id="contribution"><h2>My individual contributions</h2><p>I developed the Python and OpenCV shape recognition routines, programmed pick-and-place motion sequences, and troubleshot recognition and movement timing through iterative tests.</p></section><section id="process"><h2>Design and development</h2><p>The vision routine filters candidate contours and classifies their geometry. Camera calibration and coordinate transforms connect the selected target to the arm’s inverse-kinematics and servo commands.</p></section><section id="results"><h2>Documented results</h2><p>The project report records a successful triangle pickup. A subsequent frame was misclassified as a circle while the arm was resetting. The team added an arm-busy flag to suspend detection during motion.</p></section><section id="lessons"><h2>Lessons learned</h2><p>Motion blur and gripper occlusion can make a frame unsuitable for classification. Tying detection to arm state addresses that failure mode directly, and requiring agreement across several settled frames could further improve robustness.</p></section>
+</div>
+<aside class="case-media" aria-labelledby="media-heading">
+<h2 id="media-heading">Project gallery</h2>
+<div class="gallery"><figure><a class="gallery-link" href="../../assets/projects/shape-detection-arm/workflow.webp" aria-label="Enlarge image. Workflow diagram from contour recognition through coordinate transforms and pick-and-place"><img src="../../assets/projects/shape-detection-arm/workflow.webp" alt="Workflow diagram from contour recognition through coordinate transforms and pick-and-place" fetchpriority="high"></a><figcaption>Workflow diagram from contour recognition through coordinate transforms and pick-and-place</figcaption></figure><figure><a class="gallery-link" href="../../assets/projects/shape-detection-arm/masterpi.webp" aria-label="Enlarge image. The MasterPi camera, gripper and arm used as the hardware platform"><img src="../../assets/projects/shape-detection-arm/masterpi.webp" alt="The MasterPi camera, gripper and arm used as the hardware platform" loading="lazy" decoding="async"></a><figcaption>The MasterPi camera, gripper and arm used as the hardware platform</figcaption></figure></div>
+
+</aside>
+</div>
+<div class="wrap project-next"><a class="back-link" href="../../#work">All projects</a><a href="../snake-game/"><span class="eyebrow">Next case study</span><strong>Snake Game</strong></a></div>
+<dialog class="lightbox" aria-labelledby="lightbox-caption"><div class="lightbox-tools"><button type="button" data-gallery="previous" aria-label="Previous image">Previous</button><button type="button" data-gallery="next" aria-label="Next image">Next</button><button type="button" data-gallery="close">Close</button></div><figure><img alt=""><figcaption id="lightbox-caption" aria-live="polite"></figcaption></figure></dialog>
+</main>
+<footer class="wrap footer"><span>Ahmed Fawaaz Shaik <span class="divider">/</span> Engineering portfolio</span><a href="#main">Back to top</a></footer>
+</body>
+</html>
