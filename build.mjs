@@ -7,7 +7,7 @@ const name = identity.name;
 const escape = (value) => String(value).replace(/[&<>"']/g, (ch) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
 }[ch]));
-const resume = "assets/resume/ahmed-fawaaz-shaik.pdf";
+const resume = "assets/resume/Ahmed_Fawaaz_Shaik_Resume.pdf";
 const links = [["work", "Projects"], ["about", "About"], ["skills", "Skills"], ["experience", "Experience"], ["education", "Education"]];
 const tags = (items) => `<ul class="tags" aria-label="Technologies">${items.map((item) => `<li>${escape(item)}</li>`).join("")}</ul>`;
 const picture = (root, slug, [file, description], options = "") =>
@@ -38,7 +38,7 @@ function layout(title, description, url, root, body, socialImage) {
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href="${root || "./"}" aria-label="${name}, home"><span class="mark" aria-hidden="true">AF<span>S</span></span><span>Fawaaz Shaik</span></a>
-<nav aria-label="Main navigation"><ul>${links.map(([id, label]) => `<li><a href="${root}#${id}">${label}</a></li>`).join("")}<li><a href="${root}#resume">Résumé</a></li></ul></nav>
+<nav aria-label="Main navigation"><ul>${links.map(([id, label]) => `<li><a href="${root}#${id}">${label}</a></li>`).join("")}<li><a href="${root}#resume">Resume</a></li></ul></nav>
 <a class="button small" href="${root}#contact">Contact</a>
 </div></header>
 ${body}
@@ -62,7 +62,7 @@ const home = `
 <div class="hero-copy"><p class="eyebrow"><span class="role-dot"></span> Mechatronic Systems Engineering</p>
 <h1 id="home-title">Ahmed<br>Fawaaz Shaik<span>.</span></h1>
 <p class="hero-intro">I design, build, and program systems that bring mechanical design, electronics, and software together.</p>
-<div class="actions"><a class="button primary" href="#work">Explore projects</a><a class="button" href="${resume}" download>Download résumé</a></div>
+<div class="actions"><a class="button primary" href="#work">Explore projects</a><a class="button" href="${resume}" download>Download resume</a></div>
 <div class="hero-meta"><span>Simon Fraser University</span><span>Surrey, BC, Canada</span></div></div>
 <figure class="hero-portrait"><div class="portrait-grid"><img src="assets/profile/headshot.webp" alt="Ahmed Fawaaz Shaik" fetchpriority="high"></div>
 <figcaption><span>AHMED FAWAAZ SHAIK</span><span>BASc · 2030</span></figcaption></figure>
@@ -72,7 +72,7 @@ const home = `
 <section id="skills" class="wrap section"><div class="section-heading"><div><p class="eyebrow">Toolbox</p><h2>Technical skills</h2></div></div><div class="skill-grid">${skills.map(([label, items]) => `<article><h3>${escape(label)}</h3>${tags(items.split(", "))}</article>`).join("")}</div></section>
 <section id="experience" class="wrap section"><div class="section-heading"><div><p class="eyebrow">Work history</p><h2>Professional experience</h2></div></div><div class="timeline">${experience.map(([org, role, date, detail]) => `<article><div><p class="eyebrow">${escape(date)}</p><h3>${escape(org)}</h3></div><div><h4>${escape(role)}</h4><p>${escape(detail)}</p></div></article>`).join("")}</div></section>
 <section id="education" class="wrap section split"><div><p class="eyebrow">Education</p><h2>Simon Fraser<br>University</h2></div><div class="body-copy"><h3>Bachelor of Applied Science</h3><p>Mechatronic Systems Engineering<br>Expected graduation 2030 · Surrey, British Columbia</p></div></section>
-<section id="resume" class="wrap section split"><div><p class="eyebrow">Résumé</p><h2>Experience at a glance.</h2></div><div class="body-copy"><p>Download a PDF covering my technical experience, education, skills, and selected engineering projects.</p><a class="button" href="${resume}" download>Download résumé (PDF)</a></div></section>
+<section id="resume" class="wrap section split"><div><p class="eyebrow">Resume</p><h2>Experience at a glance.</h2></div><div class="body-copy"><p>Download a PDF covering my technical experience, education, skills, and selected engineering projects.</p><div class="actions"><a class="button" href="${resume}">View Resume (PDF)</a><a class="button" href="${resume}" download>Download resume (PDF)</a></div></div></section>
 <section id="contact" class="wrap section contact"><p class="eyebrow">Contact</p><h2>Let’s connect.</h2><p>For engineering co-op opportunities and project conversations.</p><div class="actions"><a class="button primary" href="mailto:${identity.email}">${identity.email}</a><a class="button" href="${identity.linkedin}">LinkedIn</a><a class="button" href="${identity.github}">GitHub</a></div></section>
 </main>`;
 
