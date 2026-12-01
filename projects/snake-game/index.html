@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake Game | Ahmed Fawaaz Shaik</title>
+<meta name="description" content="A native SDL2 game with linked-list movement, an input queue, and multiplayer.">
+<meta name="theme-color" content="#06101f">
+<link rel="canonical" href="https://fawaazshaik.github.io/projects/snake-game/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmed Fawaaz Shaik">
+<meta property="og:title" content="Snake Game | Ahmed Fawaaz Shaik">
+<meta property="og:description" content="A native SDL2 game with linked-list movement, an input queue, and multiplayer.">
+<meta property="og:url" content="https://fawaazshaik.github.io/projects/snake-game/">
+<meta property="og:image" content="https://fawaazshaik.github.io/assets/projects/snake-game/gameplay.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/workstation.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="../../" aria-label="Ahmed Fawaaz Shaik, home"><span class="mark" aria-hidden="true">AF<span>S</span></span><span>Fawaaz Shaik</span></a>
+<nav aria-label="Main navigation"><ul><li><a href="../../#work">Projects</a></li><li><a href="../../#skills">Toolkit</a></li><li><a href="../../#experience">Experience</a></li><li><a href="../../#about">About</a></li><li><a href="../../#resume">Resume</a></li></ul></nav>
+<a class="button small" href="../../#contact">Contact</a>
+</div></header>
+
+<main id="main" tabindex="-1">
+<div class="wrap project-intro">
+<a class="back-link" href="../../#work">All projects</a>
+<p class="eyebrow">Software <span class="divider">/</span> April 2026 · MSE 152</p>
+<h1>Snake Game</h1><p class="lede">A native SDL2 game with linked-list movement, an input queue, and multiplayer.</p><ul class="tags" aria-label="Technologies"><li>C</li><li>SDL2</li><li>Linux</li><li>Makefile</li><li>Git</li></ul>
+<div class="case-actions"><a class="button small" href="#media-heading">Inspect project images</a><a class="button small" href="#demo-heading">Watch demonstration</a></div>
+</div>
+<div class="wrap project-layout">
+<div class="case-copy">
+<section id="objective"><h2>Engineering objective</h2><p>Extend an SDL2 course starter into a playable Snake game and exercise dynamic allocation, collision logic, and input handling.</p></section><section id="challenges"><h2>Technical challenges</h2><p>Movement updates need a consistent list state as segments are allocated and freed. Rapid key presses must be buffered and consumed in order across game ticks.</p></section><section id="contribution"><h2>My individual contributions</h2><p>The submitted input module credits me with refactoring keyboard handling to use the queue’s enqueue function. This routed direction changes through the shared queue API instead of writing to its storage directly.</p></section><section id="process"><h2>Design and development</h2><p>The team used linked-list nodes for the snake body, collision checks for walls and self-contact, and a bounded FIFO input queue. The project was structured with a Makefile and maintained with Git and GitHub. The supplied tests cover linked-list operations and queue order, capacity, and wraparound.</p></section><section id="results"><h2>Documented results</h2><p>The team submission includes scoring, lives, speed changes, restart, a pause menu, persistent high scores, and multiplayer. The gameplay recording shows the submitted game in action.</p></section><section id="lessons"><h2>Lessons learned</h2><p>A dedicated queue interface keeps input handling independent of how the queue stores events. Testing the boundary cases is especially useful for fixed-capacity buffers and dynamically allocated lists.</p></section>
+</div>
+<aside class="case-media" aria-labelledby="media-heading">
+<h2 id="media-heading">Project gallery</h2>
+<div class="gallery"><figure><a class="gallery-link" href="../../assets/projects/snake-game/gameplay.webp" aria-label="Enlarge image. Snake running in the SDL2 game window with score and lives displayed"><img src="../../assets/projects/snake-game/gameplay.webp" alt="Snake running in the SDL2 game window with score and lives displayed" fetchpriority="high"></a><figcaption>Snake running in the SDL2 game window with score and lives displayed</figcaption></figure><figure><a class="gallery-link" href="../../assets/projects/snake-game/pause-menu.webp" aria-label="Enlarge image. Snake pause menu in the SDL2 game window"><img src="../../assets/projects/snake-game/pause-menu.webp" alt="Snake pause menu in the SDL2 game window" loading="lazy" decoding="async"></a><figcaption>Snake pause menu in the SDL2 game window</figcaption></figure><figure><a class="gallery-link" href="../../assets/projects/snake-game/multiplayer.webp" aria-label="Enlarge image. Two player-controlled snakes in the multiplayer game"><img src="../../assets/projects/snake-game/multiplayer.webp" alt="Two player-controlled snakes in the multiplayer game" loading="lazy" decoding="async"></a><figcaption>Two player-controlled snakes in the multiplayer game</figcaption></figure></div>
+<section class="demo" aria-labelledby="demo-heading"><h2 id="demo-heading">Gameplay demonstration</h2><video controls playsinline preload="none" poster="../../assets/projects/snake-game/gameplay.webp" aria-label="Gameplay demonstration"><source src="../../assets/projects/snake-game/demo.mp4" type="video/mp4"><a href="../../assets/projects/snake-game/demo.mp4">Open video</a></video><p>A silent excerpt shows single-player play, the pause menu, and two-player mode. The footage is cropped to the game window.</p></section>
+</aside>
+</div>
+<div class="wrap project-next"><a class="back-link" href="../../#work">All projects</a><a href="../modular-humanoid/"><span class="eyebrow">Next case study</span><strong>Modular Humanoid Robot Design &amp; Assembly</strong></a></div>
+<dialog class="lightbox" aria-labelledby="lightbox-caption"><div class="lightbox-tools"><div><button type="button" data-gallery="previous" aria-label="Previous image">Previous</button><button type="button" data-gallery="next" aria-label="Next image">Next</button></div><div><button type="button" data-gallery="out" aria-label="Zoom out">−</button><button type="button" data-gallery="in" aria-label="Zoom in">+</button><button type="button" data-gallery="reset">Reset view</button></div><button type="button" data-gallery="close">Close</button></div><figure><div class="inspection-viewport" tabindex="0" aria-label="Image inspection area" aria-describedby="lightbox-help"><img alt="" draggable="false"></div><figcaption id="lightbox-caption" aria-live="polite"></figcaption></figure><p id="lightbox-help" class="lightbox-hint">Zoom in for detail. Drag the image or use the arrow keys in the image area to pan.</p></dialog>
+</main>
+<footer class="wrap footer"><span>Ahmed Fawaaz Shaik <span class="divider">/</span> Engineering portfolio</span><a href="#main">Back to top</a></footer>
+</body>
+</html>

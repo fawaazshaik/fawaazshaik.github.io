@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autonomous Line-Tracking &amp; Obstacle-Avoidance Robot | Ahmed Fawaaz Shaik</title>
+<meta name="description" content="A MasterPi rover combines camera feedback, PID steering, and ultrasonic ranging.">
+<meta name="theme-color" content="#06101f">
+<link rel="canonical" href="https://fawaazshaik.github.io/projects/line-tracking-robot/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmed Fawaaz Shaik">
+<meta property="og:title" content="Autonomous Line-Tracking &amp; Obstacle-Avoidance Robot | Ahmed Fawaaz Shaik">
+<meta property="og:description" content="A MasterPi rover combines camera feedback, PID steering, and ultrasonic ranging.">
+<meta property="og:url" content="https://fawaazshaik.github.io/projects/line-tracking-robot/">
+<meta property="og:image" content="https://fawaazshaik.github.io/assets/projects/line-tracking-robot/track.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/workstation.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="../../" aria-label="Ahmed Fawaaz Shaik, home"><span class="mark" aria-hidden="true">AF<span>S</span></span><span>Fawaaz Shaik</span></a>
+<nav aria-label="Main navigation"><ul><li><a href="../../#work">Projects</a></li><li><a href="../../#skills">Toolkit</a></li><li><a href="../../#experience">Experience</a></li><li><a href="../../#about">About</a></li><li><a href="../../#resume">Resume</a></li></ul></nav>
+<a class="button small" href="../../#contact">Contact</a>
+</div></header>
+
+<main id="main" tabindex="-1">
+<div class="wrap project-intro">
+<a class="back-link" href="../../#work">All projects</a>
+<p class="eyebrow">Robotics <span class="divider">/</span> May – August 2026</p>
+<h1>Autonomous Line-Tracking &amp; Obstacle-Avoidance Robot</h1><p class="lede">A MasterPi rover combines camera feedback, PID steering, and ultrasonic ranging.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>PID control</li><li>OpenCV</li><li>Ultrasonic sensing</li></ul>
+<div class="case-actions"><a class="button small" href="#media-heading">Inspect project images</a><a class="button small" href="#demo-heading">Watch demonstration</a></div>
+</div>
+<div class="wrap project-layout">
+<div class="case-copy">
+<section id="objective"><h2>Engineering objective</h2><p>Follow a marked path autonomously and respond when an obstacle interrupts the route.</p></section><section id="challenges"><h2>Technical challenges</h2><p>The robot needed stable steering corrections while monitoring distance. During testing, the arm itself obstructed the ultrasonic sensor and triggered false detections.</p></section><section id="contribution"><h2>My individual contributions</h2><p>I programmed PID-based motor speed adjustments, integrated ultrasonic feedback with navigation logic, and tested and debugged sensor readings and motor responses.</p></section><section id="process"><h2>Design and development</h2><p>OpenCV estimates the line centre, and PID output adjusts motor speeds based on the resulting position error. The navigation routine averages ultrasonic readings and uses a 20 cm obstacle threshold to switch from line tracking to the avoidance routine.</p></section><section id="results"><h2>Documented results</h2><p>The project implemented autonomous line tracking and obstacle-triggered stop and reverse behaviours. Navigation routines were refined through sensor and motor testing.</p></section><section id="lessons"><h2>Lessons learned</h2><p>Line tracking and obstacle response need to be tested together because a manoeuvre can move the line out of the camera’s field of view.</p></section>
+</div>
+<aside class="case-media" aria-labelledby="media-heading">
+<h2 id="media-heading">Project gallery</h2>
+<div class="gallery"><figure><a class="gallery-link" href="../../assets/projects/line-tracking-robot/track.webp" aria-label="Enlarge image. MasterPi on the marked test course beside a track obstacle"><img src="../../assets/projects/line-tracking-robot/track.webp" alt="MasterPi on the marked test course beside a track obstacle" fetchpriority="high"></a><figcaption>MasterPi on the marked test course beside a track obstacle</figcaption></figure><figure><a class="gallery-link" href="../../assets/projects/line-tracking-robot/demo-poster.webp" aria-label="Enlarge image. Frame from the robot’s test run on a blue line"><img src="../../assets/projects/line-tracking-robot/demo-poster.webp" alt="Frame from the robot’s test run on a blue line" loading="lazy" decoding="async"></a><figcaption>Frame from the robot’s test run on a blue line</figcaption></figure><figure><a class="gallery-link" href="../../assets/projects/line-tracking-robot/workflow.webp" aria-label="Enlarge image. Workflow diagram showing camera input, PID steering and ultrasonic feedback"><img src="../../assets/projects/line-tracking-robot/workflow.webp" alt="Workflow diagram showing camera input, PID steering and ultrasonic feedback" loading="lazy" decoding="async"></a><figcaption>Workflow diagram showing camera input, PID steering and ultrasonic feedback</figcaption></figure></div>
+<section class="demo" aria-labelledby="demo-heading"><h2 id="demo-heading">Line-tracking demonstration</h2><video controls playsinline preload="none" poster="../../assets/projects/line-tracking-robot/demo-poster.webp" aria-label="Line-tracking demonstration"><source src="../../assets/projects/line-tracking-robot/demo.mp4" type="video/mp4"><a href="../../assets/projects/line-tracking-robot/demo.mp4">Open video</a></video><p>A short, silent lab clip shows the MasterPi rover driving on the marked test track.</p></section>
+</aside>
+</div>
+<div class="wrap project-next"><a class="back-link" href="../../#work">All projects</a><a href="../shape-detection-arm/"><span class="eyebrow">Next case study</span><strong>Computer Vision-Based Shape Detection &amp; Robotic Arm</strong></a></div>
+<dialog class="lightbox" aria-labelledby="lightbox-caption"><div class="lightbox-tools"><div><button type="button" data-gallery="previous" aria-label="Previous image">Previous</button><button type="button" data-gallery="next" aria-label="Next image">Next</button></div><div><button type="button" data-gallery="out" aria-label="Zoom out">−</button><button type="button" data-gallery="in" aria-label="Zoom in">+</button><button type="button" data-gallery="reset">Reset view</button></div><button type="button" data-gallery="close">Close</button></div><figure><div class="inspection-viewport" tabindex="0" aria-label="Image inspection area" aria-describedby="lightbox-help"><img alt="" draggable="false"></div><figcaption id="lightbox-caption" aria-live="polite"></figcaption></figure><p id="lightbox-help" class="lightbox-hint">Zoom in for detail. Drag the image or use the arrow keys in the image area to pan.</p></dialog>
+</main>
+<footer class="wrap footer"><span>Ahmed Fawaaz Shaik <span class="divider">/</span> Engineering portfolio</span><a href="#main">Back to top</a></footer>
+</body>
+</html>

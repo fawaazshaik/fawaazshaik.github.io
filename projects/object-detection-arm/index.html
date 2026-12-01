@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Powered Object Detection &amp; Robotic Arm | Ahmed Fawaaz Shaik</title>
+<meta name="description" content="Camera detections feed an inverse-kinematics workflow on a MasterPi robotic arm.">
+<meta name="theme-color" content="#06101f">
+<link rel="canonical" href="https://fawaazshaik.github.io/projects/object-detection-arm/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmed Fawaaz Shaik">
+<meta property="og:title" content="AI-Powered Object Detection &amp; Robotic Arm | Ahmed Fawaaz Shaik">
+<meta property="og:description" content="Camera detections feed an inverse-kinematics workflow on a MasterPi robotic arm.">
+<meta property="og:url" content="https://fawaazshaik.github.io/projects/object-detection-arm/">
+<meta property="og:image" content="https://fawaazshaik.github.io/assets/projects/object-detection-arm/masterpi.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/workstation.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="../../" aria-label="Ahmed Fawaaz Shaik, home"><span class="mark" aria-hidden="true">AF<span>S</span></span><span>Fawaaz Shaik</span></a>
+<nav aria-label="Main navigation"><ul><li><a href="../../#work">Projects</a></li><li><a href="../../#skills">Toolkit</a></li><li><a href="../../#experience">Experience</a></li><li><a href="../../#about">About</a></li><li><a href="../../#resume">Resume</a></li></ul></nav>
+<a class="button small" href="../../#contact">Contact</a>
+</div></header>
+
+<main id="main" tabindex="-1">
+<div class="wrap project-intro">
+<a class="back-link" href="../../#work">All projects</a>
+<p class="eyebrow">Robotics <span class="divider">/</span> May – August 2026</p>
+<h1>AI-Powered Object Detection &amp; Robotic Arm</h1><p class="lede">Camera detections feed an inverse-kinematics workflow on a MasterPi robotic arm.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>YOLOX</li><li>MasterPi</li><li>Inverse kinematics</li></ul>
+<div class="case-actions"><a class="button small" href="#media-heading">Inspect project images</a></div>
+</div>
+<div class="wrap project-layout">
+<div class="case-copy">
+<section id="objective"><h2>Engineering objective</h2><p>Connect camera-based object recognition to a robotic arm so recognized targets can inform manipulation.</p></section><section id="challenges"><h2>Technical challenges</h2><p>The detection process, coordinate transfer, and motor commands had to stay synchronized. Arm positioning also depended on reliable wiring and predictable hardware response.</p></section><section id="contribution"><h2>My individual contributions</h2><p>I integrated YOLOX camera detections with MasterPi, developed Python control functions linking detections to arm positions and motor commands, and diagnosed wiring and motion issues during integration.</p></section><section id="process"><h2>Design and development</h2><p>The program reads detections from an external vision process and hands them to motion logic. The arm uses inverse kinematics for target poses and commands the servos through a staged movement sequence.</p></section><section id="results"><h2>Documented results</h2><p>During an integration test, the arm ran its search sequence but received no detections. The team traced the issue to missing execute permission on the rebuilt YOLOX binary. After restoring permission, the detector sent labels and the left and right search states updated.</p></section><section id="lessons"><h2>Lessons learned</h2><p>A working motion loop can hide a failed vision process. Checking the detector’s startup status and logging an explicit failure would make this easier to diagnose.</p></section>
+</div>
+<aside class="case-media" aria-labelledby="media-heading">
+<h2 id="media-heading">Project gallery</h2>
+<div class="gallery"><figure><a class="gallery-link" href="../../assets/projects/object-detection-arm/masterpi.webp" aria-label="Enlarge image. MasterPi hardware platform with an orange robotic arm, camera and gripper"><img src="../../assets/projects/object-detection-arm/masterpi.webp" alt="MasterPi hardware platform with an orange robotic arm, camera and gripper" fetchpriority="high"></a><figcaption>MasterPi hardware platform with an orange robotic arm, camera and gripper</figcaption></figure><figure><a class="gallery-link" href="../../assets/projects/object-detection-arm/workflow.webp" aria-label="Enlarge image. Workflow diagram from YOLOX detections through inverse kinematics to servo motion"><img src="../../assets/projects/object-detection-arm/workflow.webp" alt="Workflow diagram from YOLOX detections through inverse kinematics to servo motion" loading="lazy" decoding="async"></a><figcaption>Workflow diagram from YOLOX detections through inverse kinematics to servo motion</figcaption></figure></div>
+
+</aside>
+</div>
+<div class="wrap project-next"><a class="back-link" href="../../#work">All projects</a><a href="../line-tracking-robot/"><span class="eyebrow">Next case study</span><strong>Autonomous Line-Tracking &amp; Obstacle-Avoidance Robot</strong></a></div>
+<dialog class="lightbox" aria-labelledby="lightbox-caption"><div class="lightbox-tools"><div><button type="button" data-gallery="previous" aria-label="Previous image">Previous</button><button type="button" data-gallery="next" aria-label="Next image">Next</button></div><div><button type="button" data-gallery="out" aria-label="Zoom out">−</button><button type="button" data-gallery="in" aria-label="Zoom in">+</button><button type="button" data-gallery="reset">Reset view</button></div><button type="button" data-gallery="close">Close</button></div><figure><div class="inspection-viewport" tabindex="0" aria-label="Image inspection area" aria-describedby="lightbox-help"><img alt="" draggable="false"></div><figcaption id="lightbox-caption" aria-live="polite"></figcaption></figure><p id="lightbox-help" class="lightbox-hint">Zoom in for detail. Drag the image or use the arrow keys in the image area to pan.</p></dialog>
+</main>
+<footer class="wrap footer"><span>Ahmed Fawaaz Shaik <span class="divider">/</span> Engineering portfolio</span><a href="#main">Back to top</a></footer>
+</body>
+</html>
