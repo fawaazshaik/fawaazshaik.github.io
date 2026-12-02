@@ -8,7 +8,7 @@ const name = identity.name;
 const escape = (value) => String(value).replace(/[&<>"']/g, (ch) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
 }[ch]));
-const resume = "assets/resume/Ahmed_Fawaaz_Shaik_Resume.pdf";
+const resume = "assets/resume/Ahmed_Fawaaz_Shaik_CoopResume.pdf";
 const links = [["work", "Projects"], ["skills", "Toolkit"], ["experience", "Experience"], ["about", "About"]];
 const tags = (items) => `<ul class="tags" aria-label="Technologies">${items.map((item) => `<li>${escape(item)}</li>`).join("")}</ul>`;
 const picture = (root, slug, [file, description], options = "") =>
@@ -86,7 +86,11 @@ const home = `
 <section id="about" class="wrap section about" data-reveal><figure><img src="assets/profile/headshot.webp" alt="Ahmed Fawaaz Shaik" width="288" height="288" loading="lazy"></figure><div class="body-copy"><p class="eyebrow">About me</p><h2>Hi, I’m Fawaaz.</h2><p>I’m studying Mechatronic Systems Engineering at Simon Fraser University. The part of a build I like most is the first time the hardware and software work together, whether that’s a camera guiding a gripper or a PCB fitting into the enclosure I designed.</p><p>Teaching robotics has made me a better troubleshooter. Working through a noisy sensor or a misbehaving motor with a student forces me to explain what I’m testing, what I expect, and what I’d try next.</p></div></section>
 <section id="education" class="wrap section split"><div><p class="eyebrow">Education</p><h2>Simon Fraser<br>University</h2></div><div class="body-copy"><h3>Bachelor of Applied Science</h3><p>Mechatronic Systems Engineering<br>Expected graduation 2030 · Surrey, British Columbia</p></div></section>
 <section id="resume" class="wrap section split" data-reveal><div><p class="eyebrow">Resume</p><h2>Experience at a glance.</h2></div><div class="body-copy"><p>Download a PDF covering my technical experience, education, skills, and selected engineering projects.</p><div class="actions"><a class="button primary" href="${resume}">View Resume (PDF)</a><a class="button" href="${resume}" download>Download resume (PDF)</a></div></div></section>
-<section id="contact" class="wrap section contact"><p class="eyebrow">Contact</p><h2>Let’s connect.</h2><p>For engineering co-op opportunities and project conversations.</p><div class="actions"><a class="button primary" href="mailto:${identity.email}">${identity.email}</a><a class="button" href="${identity.linkedin}">LinkedIn</a><a class="button" href="${identity.github}">GitHub</a></div></section>
+<section id="contact" class="wrap section contact"><p class="eyebrow">Contact</p><h2>Let’s connect.</h2><p>For engineering co-op opportunities and project conversations.</p>
+<div class="contact-email-grid">
+<a class="contact-email" href="mailto:${identity.personalEmail}"><strong>Personal Email</strong><span>${identity.personalEmail}</span></a>
+<a class="contact-email" href="mailto:${identity.sfuEmail}"><strong>SFU Email</strong><span>${identity.sfuEmail}</span></a>
+</div><div class="actions"><a class="button" href="${identity.linkedin}">LinkedIn</a><a class="button" href="${identity.github}">GitHub</a></div></section>
 </main>`;
 
 writeFileSync("index.html", layout(`${name} | Engineering Portfolio`, "Engineering portfolio of Ahmed Fawaaz Shaik, an SFU mechatronics student working across robotics, CAD, embedded electronics, and software.", "/", "", home, "projects/e-cap/exploded.webp"));

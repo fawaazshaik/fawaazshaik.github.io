@@ -18,7 +18,7 @@ Open http://localhost:8000. The site has no third-party runtime dependencies or 
 - Edit project descriptions, experience, skills, and contact links in `content.mjs`.
 - Edit page structure and metadata in `build.mjs`, foundational styles in `assets/site.css`, the workstation theme in `assets/workstation.css`, and interactions in `assets/site.js`.
 - Edit skill-to-project links and logo assignments in `inventory.mjs`. Space Grotesk, Devicon, and Simple Icons assets are served locally with their licenses.
-- Replace `assets/resume/Ahmed_Fawaaz_Shaik_Resume.pdf` with a public-safe PDF when updating the resume.
+- Replace `assets/resume/Ahmed_Fawaaz_Shaik_CoopResume.pdf` with a public-safe PDF when updating the resume.
 - Run `node build.mjs` after source edits. Check the result on desktop and mobile before opening a pull request.
 
 ## Add a project

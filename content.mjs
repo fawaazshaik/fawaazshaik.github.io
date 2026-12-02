@@ -1,6 +1,7 @@
 export const identity = {
   name: "Ahmed Fawaaz Shaik",
-  email: "afs9@sfu.ca",
+  personalEmail: "ahmedfawaazshaik@gmail.com",
+  sfuEmail: "afs9@sfu.ca",
   linkedin: "https://www.linkedin.com/in/fawaaz-shaik-b1543b226/",
   github: "https://github.com/fawaazshaik"
 };

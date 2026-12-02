@@ -236,6 +236,31 @@ nav a { font-size: .94rem; }
 .about figure { max-width: 24rem; padding: .65rem; border: 1px solid var(--line); background: #10263c; }
 .about img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 .contact { background: linear-gradient(115deg, #102e4d, #0a1e34); border-color: #305e81; border-radius: .25rem; }
+.contact-email-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: .65rem;
+  max-width: 40rem;
+  margin-bottom: .9rem;
+}
+.contact-email {
+  display: grid;
+  gap: .2rem;
+  padding: .8rem 1rem;
+  border: 1px solid #426b90;
+  border-radius: .2rem;
+  background: linear-gradient(178deg, #142c46, #0c2037);
+  color: var(--text);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: border-color .2s, box-shadow .2s;
+}
+.contact-email span { color: var(--accent); text-decoration: underline; }
+.contact-email:hover, .contact-email:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 0 17px #289dff28;
+  color: var(--text);
+}
 #resume {
   padding: clamp(1.4rem, 5vw, 3.2rem);
   margin-bottom: 2rem;
